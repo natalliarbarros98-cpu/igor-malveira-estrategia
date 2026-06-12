@@ -1,0 +1,1464 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Estratégia de Crescimento Digital — Igor Malveira. Diagnóstico, SWOT, Plano Editorial e Planos de Gestão para Instagram 2026.">
+    <title>Estratégia de Crescimento Digital — Igor Malveira · 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+    /* ═══════════════════════════════════
+       TOKENS
+    ═══════════════════════════════════ */
+    :root {
+        --navy:       #0B1E3C;
+        --navy-mid:   #162D54;
+        --gold:       #C9A96E;
+        --gold-light: #E2C98A;
+        --gold-faint: rgba(201,169,110,0.1);
+        --gold-border:rgba(201,169,110,0.3);
+        --white:      #FAFAFA;
+        --parchment:  #F4F2EF;
+        --parchment2: #EDE9E4;
+        --text:       #1A1A2E;
+        --text-mid:   #3D4B5C;
+        --text-muted: #8490A0;
+        --border:     rgba(11,30,60,0.08);
+        --border-mid: rgba(11,30,60,0.14);
+        --green:      #2D6A4F;
+        --green-bg:   rgba(45,106,79,0.08);
+        --red:        #9B2335;
+        --red-bg:     rgba(155,35,53,0.08);
+        --amber:      #92600A;
+        --amber-bg:   rgba(146,96,10,0.08);
+        --blue:       #1E3A68;
+        --blue-bg:    rgba(30,58,104,0.08);
+        --shadow-sm:  0 2px 12px rgba(11,30,60,0.06);
+        --shadow-md:  0 8px 32px rgba(11,30,60,0.1);
+        --shadow-lg:  0 20px 60px rgba(11,30,60,0.14);
+        --ease:       cubic-bezier(0.4,0,0.2,1);
+    }
+
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+
+    body {
+        font-family: 'DM Sans', sans-serif;
+        background: var(--white);
+        color: var(--text);
+        line-height: 1.75;
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+    }
+
+    @media (prefers-reduced-motion:reduce) {
+        *, *::before, *::after { animation-duration:.01ms !important; transition-duration:.01ms !important; }
+    }
+
+    /* ── Utilities ── */
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 3rem; }
+    @media (max-width:768px) { .container { padding: 0 1.5rem; } }
+
+    .gold-rule { display:block; width:2.5rem; height:1px; background:var(--gold); margin-bottom:1.2rem; }
+
+    .eyebrow {
+        font-size: 0.68rem;
+        font-weight: 600;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--gold);
+        display: flex;
+        align-items: center;
+        gap: 0.7rem;
+        margin-bottom: 1rem;
+    }
+
+    h2.display {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: clamp(2.4rem, 4vw, 3.8rem);
+        font-weight: 400;
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+        color: var(--navy);
+        margin-bottom: 1.2rem;
+    }
+
+    h2.display em { font-style:italic; font-weight:300; }
+
+    .section-lead {
+        font-size: 1rem;
+        color: var(--text-mid);
+        max-width: 540px;
+        line-height: 1.85;
+        margin-bottom: 3.5rem;
+    }
+
+    /* ── Reveal ── */
+    .r {
+        opacity: 0;
+        transform: translateY(28px);
+        transition: opacity .7s var(--ease), transform .7s var(--ease);
+    }
+    .r.v { opacity:1; transform:translateY(0); }
+    .d1 { transition-delay:.08s; }
+    .d2 { transition-delay:.16s; }
+    .d3 { transition-delay:.24s; }
+    .d4 { transition-delay:.32s; }
+    .d5 { transition-delay:.40s; }
+    .d6 { transition-delay:.48s; }
+
+    /* ═══════════════════════════════════
+       NAV
+    ═══════════════════════════════════ */
+    #nav {
+        position: fixed;
+        inset: 0 0 auto 0;
+        z-index: 1000;
+        background: rgba(250,250,250,0.95);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        border-bottom: 1px solid var(--border);
+        transition: box-shadow .4s var(--ease);
+    }
+
+    #nav.scrolled { box-shadow: var(--shadow-sm); }
+
+    .nav-inner {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 3rem;
+        height: 72px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        transition: height .4s var(--ease);
+    }
+
+    #nav.scrolled .nav-inner { height: 58px; }
+
+    .nav-brand { text-decoration:none; }
+    .nav-brand-main {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 1.45rem;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        color: var(--navy);
+        display: block;
+        line-height: 1.1;
+    }
+    .nav-brand-sub {
+        font-size: 0.6rem;
+        font-weight: 500;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--text-muted);
+        display: block;
+    }
+
+    .nav-links { display:flex; gap:2.5rem; list-style:none; align-items:center; }
+
+    .nav-links a {
+        font-size: 0.8rem;
+        font-weight: 500;
+        letter-spacing: 0.04em;
+        color: var(--text-mid);
+        text-decoration: none;
+        position: relative;
+        transition: color .3s;
+    }
+
+    .nav-links a::after {
+        content:'';
+        position:absolute;
+        bottom:-3px; left:0;
+        width:0; height:1px;
+        background:var(--gold);
+        transition: width .35s var(--ease);
+    }
+
+    .nav-links a:hover { color:var(--navy); }
+    .nav-links a:hover::after { width:100%; }
+
+    .nav-cta {
+        padding: .6rem 1.4rem;
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--gold);
+        border: 1px solid var(--gold-border);
+        border-radius: 2px;
+        background: transparent;
+        cursor: pointer;
+        font-family: 'DM Sans', sans-serif;
+        text-decoration: none;
+        transition: all .3s;
+        white-space: nowrap;
+    }
+
+    .nav-cta:hover { background:var(--gold); color:var(--white); }
+
+    .nav-ham { display:none; flex-direction:column; gap:5px; cursor:pointer; background:none; border:none; padding:4px; }
+    .nav-ham span { display:block; width:20px; height:1.5px; background:var(--navy); transition:all .3s; }
+
+    .mob-menu {
+        display:none;
+        position:fixed;
+        inset:72px 0 0;
+        background:var(--white);
+        z-index:999;
+        padding:2rem 1.5rem;
+        border-top:1px solid var(--border);
+    }
+    .mob-menu.open { display:block; }
+    .mob-menu ul { list-style:none; }
+    .mob-menu li { border-bottom:1px solid var(--border); }
+    .mob-menu a { display:block; padding:1rem 0; font-size:1rem; font-weight:500; color:var(--navy); text-decoration:none; }
+
+    @media (max-width:860px) {
+        .nav-links { display:none; }
+        .nav-ham { display:flex; }
+    }
+
+    /* ═══════════════════════════════════
+       HERO
+    ═══════════════════════════════════ */
+    #hero {
+        min-height: 100vh;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        padding-top: 72px;
+        overflow: hidden;
+        position: relative;
+    }
+
+    .hero-left {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 6rem 4rem 6rem 3rem;
+        max-width: 600px;
+        margin-left: auto;
+        position: relative;
+        z-index: 2;
+    }
+
+    .hero-tag {
+        font-size: 0.65rem;
+        font-weight: 600;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--gold);
+        display: flex;
+        align-items: center;
+        gap: 0.7rem;
+        margin-bottom: 2rem;
+        opacity: 0;
+        animation: hUp .8s .2s forwards;
+    }
+
+    .hero-tag::before { content:''; width:2.5rem; height:1px; background:var(--gold); flex-shrink:0; }
+
+    .hero-h1 {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: clamp(3rem, 5.5vw, 5.2rem);
+        font-weight: 400;
+        line-height: 1.02;
+        letter-spacing: -0.03em;
+        color: var(--navy);
+        margin-bottom: 1.5rem;
+        opacity: 0;
+        animation: hUp .9s .38s forwards;
+    }
+
+    .hero-h1 em { font-style:italic; font-weight:300; color:var(--gold); }
+
+    .hero-sub {
+        font-size: 1rem;
+        color: var(--text-mid);
+        line-height: 1.8;
+        max-width: 400px;
+        margin-bottom: 3.5rem;
+        opacity: 0;
+        animation: hUp .9s .52s forwards;
+    }
+
+    /* Stats strip */
+    .hero-stats {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        border: 1px solid var(--border-mid);
+        opacity: 0;
+        animation: hUp .9s .66s forwards;
+    }
+
+    .hstat {
+        padding: 1.6rem 1.2rem;
+        position: relative;
+        background: var(--white);
+        transition: background .4s;
+    }
+
+    .hstat + .hstat { border-left: 1px solid var(--border-mid); }
+
+    .hstat::after {
+        content:'';
+        position:absolute;
+        bottom:0; left:0;
+        width:0; height:2px;
+        background:var(--gold);
+        transition: width .5s var(--ease);
+    }
+
+    .hstat:hover::after { width:100%; }
+    .hstat:hover { background: var(--parchment); }
+
+    .hstat-num {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 2.2rem;
+        font-weight: 600;
+        color: var(--navy);
+        line-height: 1;
+        margin-bottom: 0.3rem;
+    }
+
+    .hstat-label {
+        font-size: 0.7rem;
+        font-weight: 500;
+        letter-spacing: 0.07em;
+        text-transform: uppercase;
+        color: var(--text-muted);
+    }
+
+    .hstat-alert {
+        font-size: 0.62rem;
+        color: var(--red);
+        font-weight: 600;
+        letter-spacing: 0.05em;
+        margin-top: 0.2rem;
+    }
+
+    /* Hero right panel */
+    .hero-right {
+        position: relative;
+        overflow: hidden;
+        background: linear-gradient(155deg, var(--parchment) 0%, var(--parchment2) 60%, #DDD8D0 100%);
+    }
+
+    .hero-right-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(to right, rgba(250,250,250,.3) 0%, transparent 25%);
+    }
+
+    .hero-monogram {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 18rem;
+        font-weight: 300;
+        color: rgba(11,30,60,0.06);
+        letter-spacing: -0.05em;
+        line-height: 1;
+        user-select: none;
+        white-space: nowrap;
+    }
+
+    .hero-deco-ring {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 55%;
+        aspect-ratio: 1;
+        border-radius: 50%;
+        border: 1px solid rgba(201,169,110,0.15);
+    }
+
+    .hero-deco-ring2 {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 75%;
+        aspect-ratio: 1;
+        border-radius: 50%;
+        border: 1px solid rgba(201,169,110,0.08);
+    }
+
+    .hero-badge {
+        position: absolute;
+        bottom: 2.5rem;
+        left: -1rem;
+        background: var(--white);
+        border: 1px solid var(--border);
+        padding: 1rem 1.4rem;
+        box-shadow: var(--shadow-md);
+        z-index: 3;
+        opacity: 0;
+        animation: bIn .7s 1.1s forwards;
+        min-width: 190px;
+    }
+
+    .hero-badge-label { font-size: 0.62rem; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--gold); margin-bottom:.3rem; }
+    .hero-badge-main  { font-size: 0.9rem; font-weight:600; color:var(--navy); }
+    .hero-badge-sub   { font-size: 0.72rem; color:var(--text-muted); margin-top:.15rem; }
+
+    .hero-scroll-ind {
+        position: absolute;
+        bottom: 2rem;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: .4rem;
+        opacity: 0;
+        animation: hUp .8s 1.3s forwards;
+        z-index: 3;
+    }
+
+    .hero-scroll-ind span { font-size:.58rem; letter-spacing:.18em; text-transform:uppercase; color:var(--text-muted); }
+
+    .hero-scroll-line {
+        width: 1px;
+        height: 2.5rem;
+        background: linear-gradient(to bottom, var(--gold), transparent);
+        animation: sPulse 2s 1.6s infinite;
+    }
+
+    @keyframes hUp  { from{opacity:0;transform:translateY(22px)} to{opacity:1;transform:translateY(0)} }
+    @keyframes bIn  { from{opacity:0;transform:translateX(-16px)} to{opacity:1;transform:translateX(0)} }
+    @keyframes sPulse { 0%,100%{opacity:1} 50%{opacity:.3} }
+
+    @media (max-width:900px) {
+        #hero { grid-template-columns:1fr; min-height:auto; }
+        .hero-left { padding:4rem 1.5rem 3rem; max-width:100%; margin:0; }
+        .hero-right { min-height:50vw; }
+        .hero-stats { grid-template-columns:repeat(2,1fr); }
+        .hero-scroll-ind { display:none; }
+        .hero-badge { left:.5rem; bottom:1.5rem; }
+    }
+
+    /* ═══════════════════════════════════
+       SECTION PADDING
+    ═══════════════════════════════════ */
+    .sec { padding: 7rem 0; }
+    .sec-bg { background: var(--parchment); }
+    .sec-navy { background: var(--navy); }
+
+    /* ═══════════════════════════════════
+       DIAGNÓSTICO
+    ═══════════════════════════════════ */
+    .diag-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5px;
+        background: var(--border);
+        border: 1px solid var(--border);
+        margin-top: 3.5rem;
+    }
+
+    .diag-card {
+        background: var(--white);
+        padding: 2.4rem 2rem;
+        position: relative;
+        transition: background .4s var(--ease);
+    }
+
+    .diag-card::before {
+        content:'';
+        position:absolute;
+        top:0; left:0; right:0;
+        height:2px;
+        background:transparent;
+        transition: background .4s;
+    }
+
+    .diag-card:hover { background: var(--parchment); }
+    .diag-card:hover::before { background: var(--gold); }
+
+    .diag-status {
+        display: inline-flex;
+        align-items: center;
+        gap: .4rem;
+        font-size: .65rem;
+        font-weight: 700;
+        letter-spacing: .14em;
+        text-transform: uppercase;
+        margin-bottom: .8rem;
+        padding: .25rem .7rem;
+        border-radius: 2px;
+    }
+
+    .status-warn  { background:rgba(146,96,10,.1);  color:var(--amber); }
+    .status-bad   { background:rgba(155,35,53,.1);  color:var(--red);   }
+    .status-ok    { background:rgba(45,106,79,.1);  color:var(--green); }
+
+    .diag-card h4 {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 1.3rem;
+        font-weight: 600;
+        color: var(--navy);
+        margin-bottom: .6rem;
+    }
+
+    .diag-card p { font-size: .88rem; color: var(--text-mid); line-height: 1.75; }
+
+    @media (max-width:900px) { .diag-grid { grid-template-columns:repeat(2,1fr); } }
+    @media (max-width:600px) { .diag-grid { grid-template-columns:1fr; } }
+
+    /* ═══════════════════════════════════
+       SWOT
+    ═══════════════════════════════════ */
+    .swot-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5px;
+        background: var(--border);
+        border: 1px solid var(--border);
+        margin-top: 3.5rem;
+    }
+
+    .swot-box {
+        background: var(--white);
+        padding: 3rem 2.5rem;
+        border-left: 3px solid transparent;
+        position: relative;
+        transition: background .4s;
+    }
+
+    .swot-box:hover { background: var(--parchment); }
+
+    .swot-box.sf { border-color: var(--green); }
+    .swot-box.wk { border-color: var(--red);   }
+    .swot-box.op { border-color: var(--amber);  }
+    .swot-box.th { border-color: var(--blue);   }
+
+    .swot-letter {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 4.5rem;
+        font-weight: 300;
+        line-height: 1;
+        position: absolute;
+        top: 1.2rem;
+        right: 1.8rem;
+        color: rgba(11,30,60,0.06);
+        user-select: none;
+    }
+
+    .swot-box h4 {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 1.5rem;
+        font-weight: 600;
+        margin-bottom: 1.5rem;
+    }
+
+    .swot-box.sf h4 { color: var(--green); }
+    .swot-box.wk h4 { color: var(--red);   }
+    .swot-box.op h4 { color: var(--amber);  }
+    .swot-box.th h4 { color: var(--blue);   }
+
+    .swot-box ul { list-style:none; }
+
+    .swot-box li {
+        font-size: .88rem;
+        color: var(--text-mid);
+        padding: .55rem 0 .55rem 1rem;
+        border-bottom: 1px solid var(--border);
+        position: relative;
+    }
+
+    .swot-box li:last-child { border-bottom:none; }
+    .swot-box li::before { content:'–'; position:absolute; left:0; color:var(--text-muted); }
+
+    @media (max-width:700px) { .swot-grid { grid-template-columns:1fr; } }
+
+    /* ═══════════════════════════════════
+       ESTRATÉGIA
+    ═══════════════════════════════════ */
+    .pillars { margin-top: 3rem; }
+
+    .pillar {
+        display: grid;
+        grid-template-columns: 3.5rem 1fr;
+        gap: 2rem;
+        padding: 2.5rem 0;
+        border-bottom: 1px solid var(--border);
+        align-items: start;
+    }
+
+    .pillar:first-child { border-top: 1px solid var(--border); }
+
+    .pillar-n {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 2.8rem;
+        font-weight: 300;
+        color: rgba(11,30,60,0.12);
+        line-height: 1;
+    }
+
+    .pillar-body h3 {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 1.7rem;
+        font-weight: 600;
+        color: var(--navy);
+        margin-bottom: .6rem;
+    }
+
+    .pillar-body p { font-size: .9rem; color: var(--text-mid); max-width: 600px; line-height: 1.8; }
+
+    .bio-quote {
+        margin-top: 1.2rem;
+        padding: 1.2rem 1.5rem;
+        border-left: 2px solid var(--gold);
+        background: var(--parchment);
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 1.05rem;
+        font-style: italic;
+        color: var(--navy);
+        border-radius: 0 2px 2px 0;
+    }
+
+    /* Reels mix */
+    .reels-grid {
+        display: grid;
+        grid-template-columns: repeat(4,1fr);
+        gap: 1.5px;
+        background: var(--border);
+        border: 1px solid var(--border);
+        margin-top: 2rem;
+    }
+
+    .reel-card {
+        background: var(--white);
+        padding: 2rem 1.5rem;
+        transition: background .4s;
+    }
+
+    .reel-card:hover { background: var(--parchment); }
+
+    .reel-pct {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 2.8rem;
+        font-weight: 300;
+        color: var(--gold);
+        opacity: .5;
+        line-height: 1;
+        margin-bottom: .6rem;
+    }
+
+    .reel-card h4 { font-size: .82rem; font-weight: 600; letter-spacing:.04em; color: var(--navy); margin-bottom: .6rem; }
+    .reel-card p  { font-size: .8rem; color: var(--text-mid); line-height: 1.7; }
+
+    @media (max-width:900px) { .reels-grid { grid-template-columns:repeat(2,1fr); } }
+    @media (max-width:500px) { .reels-grid { grid-template-columns:1fr; } }
+
+    /* ═══════════════════════════════════
+       CALENDÁRIO
+    ═══════════════════════════════════ */
+    .tbl-wrap {
+        overflow-x: auto;
+        border: 1px solid var(--border);
+        margin-top: 3rem;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        background: var(--white);
+    }
+
+    thead th {
+        background: var(--navy);
+        color: rgba(255,255,255,.65);
+        padding: 1rem 1.4rem;
+        text-align: left;
+        font-size: .7rem;
+        font-weight: 600;
+        letter-spacing: .12em;
+        text-transform: uppercase;
+        border-bottom: 1px solid rgba(255,255,255,.08);
+        white-space: nowrap;
+    }
+
+    tbody td {
+        padding: 1.1rem 1.4rem;
+        font-size: .88rem;
+        color: var(--text-mid);
+        border-bottom: 1px solid var(--border);
+    }
+
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover td { background: var(--parchment); color: var(--navy); }
+    tbody td strong { color: var(--navy); font-weight: 600; }
+
+    .tag {
+        display: inline-block;
+        padding: .18rem .6rem;
+        border-radius: 100px;
+        font-size: .62rem;
+        font-weight: 700;
+        letter-spacing: .06em;
+        text-transform: uppercase;
+        margin: .1rem .1rem;
+    }
+
+    .t-top    { background:rgba(30,58,104,.1);  color:var(--blue);  }
+    .t-mid    { background:rgba(146,96,10,.1);  color:var(--amber); }
+    .t-bottom { background:rgba(45,106,79,.1);  color:var(--green); }
+
+    /* Projection panel */
+    .proj-panel {
+        display: grid;
+        grid-template-columns: repeat(4,1fr);
+        gap: 0;
+        border: 1px solid var(--gold-border);
+        background: var(--navy);
+        margin-top: 1.5rem;
+    }
+
+    .proj-item {
+        padding: 2rem 1.8rem;
+        border-right: 1px solid rgba(255,255,255,.06);
+    }
+
+    .proj-item:last-child { border-right: none; }
+
+    .proj-n {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 1.8rem;
+        font-weight: 400;
+        color: var(--gold-light);
+        margin-bottom: .3rem;
+    }
+
+    .proj-l { font-size: .72rem; font-weight: 500; color: rgba(255,255,255,.4); letter-spacing:.04em; }
+
+    @media (max-width:700px) {
+        .proj-panel { grid-template-columns:repeat(2,1fr); }
+        .proj-item:nth-child(2) { border-right:none; }
+    }
+
+    /* ═══════════════════════════════════
+       PRICING
+    ═══════════════════════════════════ */
+    .pricing-grid {
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 1.5px;
+        background: var(--border);
+        border: 1px solid var(--border);
+        margin-top: 3.5rem;
+    }
+
+    .price-card {
+        background: var(--white);
+        padding: 3rem 2.5rem;
+        position: relative;
+        transition: background .4s;
+    }
+
+    .price-card:hover { background: var(--parchment); }
+
+    .price-card.pop {
+        background: rgba(201,169,110,0.04);
+        box-shadow: inset 0 0 0 1px var(--gold-border);
+    }
+
+    .price-badge {
+        display: inline-block;
+        font-size: .62rem;
+        font-weight: 700;
+        letter-spacing: .16em;
+        text-transform: uppercase;
+        color: var(--gold);
+        border: 1px solid var(--gold-border);
+        padding: .25rem .8rem;
+        border-radius: 100px;
+        margin-bottom: 1.8rem;
+    }
+
+    .price-card h3 {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 1.6rem;
+        font-weight: 600;
+        color: var(--navy);
+        margin-bottom: .4rem;
+    }
+
+    .price-amount {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 3.2rem;
+        font-weight: 300;
+        color: var(--navy);
+        line-height: 1;
+        margin: 1.5rem 0 .3rem;
+    }
+
+    .price-card.pop .price-amount { color: var(--gold); }
+
+    .price-period { font-size: .8rem; color: var(--text-muted); margin-bottom: 2rem; }
+
+    .price-desc {
+        font-size: .85rem;
+        color: var(--text-mid);
+        line-height: 1.75;
+        margin-bottom: 2rem;
+        padding-bottom: 2rem;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .feat-list { list-style:none; margin-bottom: 2.5rem; }
+
+    .feat-list li {
+        font-size: .86rem;
+        padding: .6rem 0;
+        border-bottom: 1px solid var(--border);
+        color: var(--text-muted);
+        display: flex;
+        align-items: center;
+        gap: .6rem;
+    }
+
+    .feat-list li:last-child { border-bottom:none; }
+    .feat-list li.on  { color: var(--navy); }
+    .feat-list li::before { content:'×'; color:var(--border-mid); font-size:.9rem; flex-shrink:0; }
+    .feat-list li.on::before { content:'✓'; color:var(--gold); }
+
+    .btn-plan {
+        display: block;
+        width: 100%;
+        padding: .95rem;
+        text-align: center;
+        font-size: .75rem;
+        font-weight: 600;
+        letter-spacing: .1em;
+        text-transform: uppercase;
+        cursor: pointer;
+        border: 1px solid var(--border-mid);
+        background: transparent;
+        color: var(--text-mid);
+        font-family: 'DM Sans', sans-serif;
+        transition: all .3s;
+        border-radius: 2px;
+    }
+
+    .btn-plan:hover { background:var(--parchment2); color:var(--navy); border-color:var(--navy); }
+
+    .btn-plan.primary {
+        background: var(--navy);
+        color: var(--white);
+        border-color: var(--navy);
+    }
+
+    .btn-plan.primary:hover { background: var(--navy-mid); }
+
+    @media (max-width:900px) { .pricing-grid { grid-template-columns:1fr; } }
+
+    /* Compare table in pricing */
+    .compare-wrap { margin-top: 2.5rem; }
+    .compare-wrap tbody td:not(:first-child) { text-align:center; font-weight:500; color:var(--navy); }
+    .tick { color: var(--gold); font-size:1rem; }
+    .dash { color: rgba(11,30,60,0.2); }
+
+    /* Mobile compare cards */
+    .compare-mobile { display:none; margin-top:2.5rem; }
+
+    .cmp-plan {
+        border: 1px solid var(--border);
+        border-radius: 2px;
+        margin-bottom: 1.2rem;
+        overflow: hidden;
+    }
+
+    .cmp-plan:last-child { margin-bottom: 0; }
+
+    .cmp-plan-header {
+        background: var(--navy);
+        padding: .9rem 1.4rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .cmp-plan-header span {
+        font-size: .75rem;
+        font-weight: 600;
+        letter-spacing: .12em;
+        text-transform: uppercase;
+        color: rgba(255,255,255,.7);
+    }
+
+    .cmp-plan-header .cmp-price {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 1.3rem;
+        font-weight: 400;
+        color: var(--gold-light);
+        letter-spacing: 0;
+    }
+
+    .cmp-plan.pop-plan .cmp-plan-header { background: var(--navy-mid); }
+    .cmp-plan.pop-plan .cmp-plan-header span { color: var(--gold-light); }
+
+    .cmp-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: .85rem 1.4rem;
+        border-bottom: 1px solid var(--border);
+        background: var(--white);
+    }
+
+    .cmp-row:last-child { border-bottom: none; }
+
+    .cmp-row-label {
+        font-size: .82rem;
+        color: var(--text-muted);
+        font-weight: 500;
+    }
+
+    .cmp-row-val {
+        font-size: .88rem;
+        font-weight: 600;
+        color: var(--navy);
+    }
+
+    .cmp-row-val .tick { color: var(--gold); }
+    .cmp-row-val .dash { color: rgba(11,30,60,.2); }
+
+    @media (max-width:640px) {
+        .compare-wrap .tbl-wrap { display:none; }
+        .compare-mobile { display:block; }
+    }
+
+    /* ═══════════════════════════════════
+       CTA FINAL
+    ═══════════════════════════════════ */
+    .cta-sec {
+        padding: 8rem 0;
+        text-align: center;
+        background: var(--parchment);
+        position: relative;
+        overflow: hidden;
+    }
+
+    .cta-orb {
+        position: absolute;
+        top: -30%;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 500px;
+        height: 500px;
+        border-radius: 50%;
+        background: radial-gradient(circle, rgba(201,169,110,0.08) 0%, transparent 70%);
+        pointer-events: none;
+    }
+
+    .cta-sec .container { position:relative; z-index:2; }
+
+    .cta-sec h2.display { margin: 1rem auto 1.5rem; max-width: 640px; }
+
+    .cta-sec p { font-size:1rem; color:var(--text-mid); margin-bottom:2.5rem; }
+
+    .btn-cta {
+        display: inline-flex;
+        align-items: center;
+        gap: .6rem;
+        padding: 1.05rem 2.8rem;
+        font-size: .78rem;
+        font-weight: 600;
+        letter-spacing: .1em;
+        text-transform: uppercase;
+        cursor: pointer;
+        background: var(--navy);
+        color: var(--white);
+        border: none;
+        font-family: 'DM Sans', sans-serif;
+        transition: all .35s;
+        border-radius: 2px;
+        text-decoration: none;
+    }
+
+    .btn-cta:hover {
+        background: var(--navy-mid);
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-md);
+    }
+
+    /* ═══════════════════════════════════
+       FOOTER
+    ═══════════════════════════════════ */
+    footer {
+        background: var(--navy);
+        padding: 3rem 0;
+    }
+
+    .footer-inner {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 3rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 2rem;
+        flex-wrap: wrap;
+    }
+
+    .footer-brand-main {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 1.35rem;
+        font-weight: 600;
+        color: rgba(255,255,255,.8);
+        letter-spacing: .04em;
+    }
+
+    .footer-brand-sub {
+        font-size: .6rem;
+        letter-spacing: .16em;
+        text-transform: uppercase;
+        color: rgba(255,255,255,.3);
+        margin-top: .15rem;
+    }
+
+    footer p { font-size: .75rem; color: rgba(255,255,255,.25); }
+
+    /* ═══════════════════════════════════
+       SCROLL-TOP BUTTON
+    ═══════════════════════════════════ */
+    #back-top {
+        position: fixed;
+        bottom: 1.8rem;
+        right: 1.8rem;
+        width: 2.4rem;
+        height: 2.4rem;
+        background: var(--navy);
+        border: none;
+        border-radius: 50%;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 900;
+        opacity: 0;
+        transform: translateY(8px);
+        transition: all .3s;
+        color: var(--white);
+    }
+
+    #back-top.v { opacity:1; transform:translateY(0); }
+    #back-top:hover { background: var(--gold); }
+    </style>
+</head>
+<body>
+
+<!-- NAV -->
+<header id="nav">
+    <div class="nav-inner">
+        <a href="#" class="nav-brand">
+            <span class="nav-brand-main">Igor Malveira</span>
+            <span class="nav-brand-sub">Estratégia Digital · Instagram 2026</span>
+        </a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#diagnostico">Diagnóstico</a></li>
+                <li><a href="#swot">Análise</a></li>
+                <li><a href="#estrategia">Estratégia</a></li>
+                <li><a href="#pricing">Planos</a></li>
+                <li><a href="#cta" class="nav-cta">Contratar</a></li>
+            </ul>
+        </nav>
+        <button class="nav-ham" id="ham" aria-label="Menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<nav class="mob-menu" id="mob" aria-label="Menu mobile">
+    <ul>
+        <li><a href="#diagnostico" class="ml">Diagnóstico</a></li>
+        <li><a href="#swot" class="ml">Análise SWOT</a></li>
+        <li><a href="#estrategia" class="ml">Estratégia</a></li>
+        <li><a href="#calendario" class="ml">Calendário</a></li>
+        <li><a href="#pricing" class="ml">Planos</a></li>
+        <li><a href="#cta" class="ml">Contato</a></li>
+    </ul>
+</nav>
+
+<main>
+
+<!-- ═══ HERO ═══ -->
+<section id="hero">
+    <div class="hero-left">
+        <p class="hero-tag">Proposta Estratégica · Junho 2026</p>
+        <h1 class="hero-h1">
+            Transformar<br>
+            <em>Autoridade</em> em<br>
+            Pacientes Reais
+        </h1>
+        <p class="hero-sub">
+            Diagnóstico completo, plano editorial estruturado e crescimento orgânico previsível para o perfil @_igormalveira.
+        </p>
+
+        <div class="hero-stats">
+            <div class="hstat">
+                <div class="hstat-num">5</div>
+                <div class="hstat-label">Posts Atuais</div>
+            </div>
+            <div class="hstat">
+                <div class="hstat-num">394</div>
+                <div class="hstat-label">Seguidores</div>
+            </div>
+            <div class="hstat">
+                <div class="hstat-num">0</div>
+                <div class="hstat-label">Reels</div>
+                <div class="hstat-alert">▲ Gap Crítico</div>
+            </div>
+            <div class="hstat">
+                <div class="hstat-num">67%</div>
+                <div class="hstat-label">Potencial de Crescimento</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-right">
+        <div class="hero-right-overlay"></div>
+        <div class="hero-deco-ring2"></div>
+        <div class="hero-deco-ring"></div>
+        <div class="hero-monogram">IM</div>
+
+        <div class="hero-badge">
+            <div class="hero-badge-label">Diagnóstico 2026</div>
+            <div class="hero-badge-main">@_igormalveira</div>
+            <div class="hero-badge-sub">Implantodontia · Montes Claros, MG</div>
+        </div>
+
+        <div class="hero-scroll-ind">
+            <span>Ver análise</span>
+            <div class="hero-scroll-line"></div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══ DIAGNÓSTICO ═══ -->
+<section id="diagnostico" class="sec">
+    <div class="container">
+        <span class="gold-rule r"></span>
+        <p class="eyebrow r">01 — Diagnóstico</p>
+        <h2 class="display r">Diagnóstico do <em>Perfil</em></h2>
+        <p class="section-lead r">O perfil @_igormalveira apresenta cenário típico de profissional em início de estruturação digital, com potencial imediato para viralizar conteúdo educativo em implantodontia.</p>
+
+        <div class="diag-grid">
+            <div class="diag-card r d1">
+                <div class="diag-status status-warn">Inconsistente</div>
+                <h4>Identidade Visual</h4>
+                <p>Foto de perfil profissional, mas posts sem coesão visual. Mistura conteúdos sem propósito de marca definido.</p>
+            </div>
+            <div class="diag-card r d2">
+                <div class="diag-status status-warn">Genérica</div>
+                <h4>Bio e Propósito</h4>
+                <p>Bio humanizada mas sem CTA claro. Falta especialidade evidente, expertise e call-to-action direto para consulta.</p>
+            </div>
+            <div class="diag-card r d3">
+                <div class="diag-status status-bad">Muito Baixa</div>
+                <h4>Frequência de Postagem</h4>
+                <p>5 posts em período indefinido. Recomendação: mínimo 4 posts + 4 reels por mês para crescimento consistente.</p>
+            </div>
+            <div class="diag-card r d1">
+                <div class="diag-status status-bad">Inexistente</div>
+                <h4>Conteúdo de Vídeo</h4>
+                <p>Zero Reels. Este é o maior gap. Reels alcançam 67% mais pessoas que posts estáticos em 2026.</p>
+            </div>
+            <div class="diag-card r d2">
+                <div class="diag-status status-warn">Confuso</div>
+                <h4>Posicionamento Profissional</h4>
+                <p>Especialidade não está clara. Cirurgia? Prótese? Implante? A indefinição dilui a mensagem para pacientes.</p>
+            </div>
+            <div class="diag-card r d3">
+                <div class="diag-status status-ok">Moderada</div>
+                <h4>Humanização</h4>
+                <p>Bio com elemento espiritual. Destaques GYM humanizam. Faltam conteúdos emocionais de bastidores da clínica.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ═══ ESTRATÉGIA ═══ -->
+<section id="estrategia" class="sec">
+    <div class="container">
+        <span class="gold-rule r"></span>
+        <p class="eyebrow r">03 — Plano de Ação</p>
+        <h2 class="display r">Estratégia de <em>Crescimento</em></h2>
+        <p class="section-lead r">4 pilares estratégicos para alavancar autoridade, gerar leads qualificados e dominar o nicho de implantodontia em Montes Claros.</p>
+
+        <div class="pillars">
+            <div class="pillar r">
+                <div class="pillar-n">01</div>
+                <div class="pillar-body">
+                    <h3>Especialização Clara</h3>
+                    <p>Redefinir bio e posicionamento para comunicar especialidade em implantodontia de forma imediata. O paciente precisa entender em 3 segundos quem é Igor e o que ele faz.</p>
+                    <div class="bio-quote">"Cirurgião-Dentista | Especialista em Implantes e Reabilitação Oral. Montes Claros-MG. Transformando sorrisos com tecnologia digital. DM para consulta"</div>
+                </div>
+            </div>
+            <div class="pillar r d1">
+                <div class="pillar-n">02</div>
+                <div class="pillar-body">
+                    <h3>Reels Como Motor de Crescimento</h3>
+                    <p>O algoritmo prioriza vídeos em 2026. Reels alcançam 67% mais pessoas que posts estáticos, crescimento 3× mais rápido e maior conversão para leads qualificados. Produção semanal é obrigatória.</p>
+                </div>
+            </div>
+            <div class="pillar r d2">
+                <div class="pillar-n">03</div>
+                <div class="pillar-body">
+                    <h3>Feed com Propósito</h3>
+                    <p>6 posts/mês estratégicos: 2 carrosseis educativos, 2 posts únicos de autoridade, 1 humanização de bastidores, 1 CTA direto para agendamento. Cada post com objetivo definido no funil.</p>
+                </div>
+            </div>
+            <div class="pillar r d3">
+                <div class="pillar-n">04</div>
+                <div class="pillar-body">
+                    <h3>Destaques que Convertem</h3>
+                    <p>Reorganizar destaques em: Cirurgias (cases reais) · Implantes (educação) · Depoimentos (prova social) · FAQ · Contato (agendamento direto).</p>
+                </div>
+            </div>
+        </div>
+
+<!-- ═══ PRICING ═══ -->
+<section id="pricing" class="sec">
+    <div class="container">
+        <span class="gold-rule r"></span>
+        <p class="eyebrow r">05 — Investimento</p>
+        <h2 class="display r">Planos de <em>Gestão</em></h2>
+        <p class="section-lead r">Escolha o plano que melhor se adequa aos seus objetivos de crescimento e posicionamento digital.</p>
+
+        <div class="pricing-grid r">
+            <!-- BÁSICO -->
+            <div class="price-card">
+                <div class="price-badge">Básico</div>
+                <h3>Essencial</h3>
+                <div class="price-desc">Manutenção de presença digital com investimento acessível para quem está estruturando.</div>
+                <div class="price-amount">R$ 840</div>
+                <div class="price-period">por mês</div>
+                <ul class="feat-list">
+                    <li class="on">6 posts por mês</li>
+                    <li class="on">4 reels por mês</li>
+                    <li class="on">Calendário editorial</li>
+                    <li class="on">1 relatório mensal</li>
+                    <li>Campanhas sazonais</li>
+                    <li>Reunião estratégica</li>
+                </ul>
+                <a href="https://wa.me/5538984190063" target="_blank" style="text-decoration:none;display:block;"><button class="btn-plan" style="width:100%">Contratar Plano</button></a>
+            </div>
+
+            <!-- PROFISSIONAL -->
+            <div class="price-card pop">
+                <div class="price-badge">Mais Popular</div>
+                <h3>Profissional</h3>
+                <div class="price-desc">Acelera crescimento e gera novos pacientes de forma consistente e previsível.</div>
+                <div class="price-amount">R$ 1.260</div>
+                <div class="price-period">por mês</div>
+                <ul class="feat-list">
+                    <li class="on">10 posts por mês</li>
+                    <li class="on">6 reels por mês</li>
+                    <li class="on">Calendário editorial</li>
+                    <li class="on">1 relatório mensal</li>
+                    <li class="on">1 campanha sazonal</li>
+                    <li>Reunião estratégica</li>
+                </ul>
+                <a href="https://wa.me/5538984190063" target="_blank" style="text-decoration:none;display:block;"><button class="btn-plan primary" style="width:100%">Contratar Plano</button></a>
+            </div>
+
+            <!-- PREMIUM -->
+            <div class="price-card">
+                <div class="price-badge">Premium</div>
+                <h3>Dominância</h3>
+                <div class="price-desc">Posicionamento dominante e gestão completa integrada para liderar o mercado local.</div>
+                <div class="price-amount">R$ 1.680</div>
+                <div class="price-period">por mês</div>
+                <ul class="feat-list">
+                    <li class="on">14 posts por mês</li>
+                    <li class="on">8 reels por mês</li>
+                    <li class="on">Calendário editorial</li>
+                    <li class="on">2 relatórios mensais</li>
+                    <li class="on">2 campanhas sazonais</li>
+                    <li class="on">Reunião estratégica mensal</li>
+                </ul>
+                <a href="https://wa.me/5538984190063" target="_blank" style="text-decoration:none;display:block;"><button class="btn-plan" style="width:100%">Contratar Plano</button></a>
+            </div>
+        </div>
+
+        <!-- COMPARE TABLE -->
+        <div class="compare-wrap r d2">
+            <div class="tbl-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Básico</th>
+                            <th>Profissional</th>
+                            <th>Premium</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Posts / Mês</strong></td>
+                            <td>6</td>
+                            <td>10</td>
+                            <td>14</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Reels / Mês</strong></td>
+                            <td>4</td>
+                            <td>6</td>
+                            <td>8</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Calendário</strong></td>
+                            <td><span class="tick">✓</span></td>
+                            <td><span class="tick">✓</span></td>
+                            <td><span class="tick">✓</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Relatórios</strong></td>
+                            <td>1</td>
+                            <td>1</td>
+                            <td>2</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Campanhas</strong></td>
+                            <td><span class="dash">—</span></td>
+                            <td>1</td>
+                            <td>2</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Reunião Estratégica</strong></td>
+                            <td><span class="dash">—</span></td>
+                            <td><span class="dash">—</span></td>
+                            <td>Mensal</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- COMPARE MOBILE CARDS -->
+        <div class="compare-mobile r d3">
+            <div class="cmp-plan">
+                <div class="cmp-plan-header">
+                    <span>Básico</span>
+                    <span class="cmp-price">R$ 840/mês</span>
+                </div>
+                <div class="cmp-row"><span class="cmp-row-label">Posts / Mês</span><span class="cmp-row-val">6</span></div>
+                <div class="cmp-row"><span class="cmp-row-label">Reels / Mês</span><span class="cmp-row-val">4</span></div>
+                <div class="cmp-row"><span class="cmp-row-label">Calendário</span><span class="cmp-row-val"><span class="tick">✓</span></span></div>
+                <div class="cmp-row"><span class="cmp-row-label">Relatórios</span><span class="cmp-row-val">1</span></div>
+                <div class="cmp-row"><span class="cmp-row-label">Campanhas</span><span class="cmp-row-val"><span class="dash">—</span></span></div>
+                <div class="cmp-row"><span class="cmp-row-label">Reunião Estratégica</span><span class="cmp-row-val"><span class="dash">—</span></span></div>
+            </div>
+            <div class="cmp-plan pop-plan">
+                <div class="cmp-plan-header">
+                    <span>Profissional ★</span>
+                    <span class="cmp-price">R$ 1.260/mês</span>
+                </div>
+                <div class="cmp-row"><span class="cmp-row-label">Posts / Mês</span><span class="cmp-row-val">10</span></div>
+                <div class="cmp-row"><span class="cmp-row-label">Reels / Mês</span><span class="cmp-row-val">6</span></div>
+                <div class="cmp-row"><span class="cmp-row-label">Calendário</span><span class="cmp-row-val"><span class="tick">✓</span></span></div>
+                <div class="cmp-row"><span class="cmp-row-label">Relatórios</span><span class="cmp-row-val">1</span></div>
+                <div class="cmp-row"><span class="cmp-row-label">Campanhas</span><span class="cmp-row-val">1</span></div>
+                <div class="cmp-row"><span class="cmp-row-label">Reunião Estratégica</span><span class="cmp-row-val"><span class="dash">—</span></span></div>
+            </div>
+            <div class="cmp-plan">
+                <div class="cmp-plan-header">
+                    <span>Premium</span>
+                    <span class="cmp-price">R$ 1.680/mês</span>
+                </div>
+                <div class="cmp-row"><span class="cmp-row-label">Posts / Mês</span><span class="cmp-row-val">14</span></div>
+                <div class="cmp-row"><span class="cmp-row-label">Reels / Mês</span><span class="cmp-row-val">8</span></div>
+                <div class="cmp-row"><span class="cmp-row-label">Calendário</span><span class="cmp-row-val"><span class="tick">✓</span></span></div>
+                <div class="cmp-row"><span class="cmp-row-label">Relatórios</span><span class="cmp-row-val">2</span></div>
+                <div class="cmp-row"><span class="cmp-row-label">Campanhas</span><span class="cmp-row-val">2</span></div>
+                <div class="cmp-row"><span class="cmp-row-label">Reunião Estratégica</span><span class="cmp-row-val">Mensal</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══ CTA FINAL ═══ -->
+<section id="cta" class="cta-sec">
+    <div class="cta-orb"></div>
+    <div class="container">
+        <span class="gold-rule r" style="margin:0 auto 1.2rem;"></span>
+        <p class="eyebrow r" style="justify-content:center;">Próximo Passo</p>
+        <h2 class="display r" style="text-align:center;">Vamos Transformar seu<br><em>Potencial em Realidade?</em></h2>
+         <a href="https://wa.me/5538984190063" target="_blank" style="text-decoration:none;display:block;"><button class="btn-plan" style="width:100%">Contratar Plano</button></a>
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-inner">
+        <div>
+            <div class="footer-brand-main">Igor Malveira</div>
+            <div class="footer-brand-sub">Estratégia Digital · 2026</div>
+        </div>
+        <p>© 2026 Agência de Marketing Digital. Todos os direitos reservados.</p>
+    </div>
+</footer>
+
+<!-- SCROLL TOP -->
+<button id="back-top" aria-label="Voltar ao topo" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2">
+        <polyline points="2,9 7,3 12,9"/>
+    </svg>
+</button>
+
+<script>
+    // Nav scroll
+    const nav = document.getElementById('nav');
+    const backTop = document.getElementById('back-top');
+
+    window.addEventListener('scroll', () => {
+        const y = window.scrollY;
+        nav.classList.toggle('scrolled', y > 60);
+        backTop.classList.toggle('v', y > 500);
+    }, { passive:true });
+
+    // Mobile menu
+    const ham = document.getElementById('ham');
+    const mob = document.getElementById('mob');
+
+    ham.addEventListener('click', () => {
+        const open = mob.classList.toggle('open');
+        ham.setAttribute('aria-expanded', open);
+        document.body.style.overflow = open ? 'hidden' : '';
+    });
+
+    document.querySelectorAll('.ml').forEach(a => {
+        a.addEventListener('click', () => {
+            mob.classList.remove('open');
+            ham.setAttribute('aria-expanded','false');
+            document.body.style.overflow = '';
+        });
+    });
+
+    // Scroll reveal
+    const obs = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+            if (e.isIntersecting) {
+                e.target.classList.add('v');
+                obs.unobserve(e.target);
+            }
+        });
+    }, { threshold: 0.1, rootMargin: '0px 0px -36px 0px' });
+
+    document.querySelectorAll('.r').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
